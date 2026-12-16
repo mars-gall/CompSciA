@@ -2,7 +2,7 @@ public class Board {
 
     public static int[][] connectFour = new int [6][7];
 
-    public String printBoard() {
+    public void printBoard() {
         for (int i = 0; i <= 5; i++) {
             System.out.println();
             System.out.println();
@@ -12,9 +12,8 @@ public class Board {
             }
         }
         System.out.println();
-        return "wowza";
-
     }
+
 
     
     
